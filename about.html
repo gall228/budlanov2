@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обо мне — Никита Шарпан</title>
+  <meta name="description" content="Факты обо мне и о том, что я снимаю.">
+  <meta name="theme-color" content="#1e1e1e">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cuprum:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Ссылка для быстрого перехода к контенту -->
+<a href="#main-content" class="sr-only">Перейти к основному контенту</a>
+
+<!-- ======================= ШАПКА ======================= -->
+<header class="header">
+  <div class="header__inner">
+    <a class="header__logo" href="index.html" aria-label="На главную">
+      <img src="logo.png" alt="Никита Шарпан — мужской фотограф">
+    </a>
+
+    <div class="header__right">
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-i18n="nav_home">Главная</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav_about">Обо мне</a></li>
+          <li><a class="nav__link" href="index.html#portfolio" data-i18n="nav_portfolio">Портфолио</a></li>
+          <li><a class="nav__link" href="index.html#services" data-i18n="nav_services">Услуги</a></li>
+          <li><a class="nav__link" href="index.html#reviews" data-i18n="nav_reviews">Отзывы</a></li>
+          <li><a class="nav__link" href="index.html#contacts" data-i18n="nav_contacts">Контакты</a></li>
+          
+          <div class="lang-switcher">
+            <button class="lang-btn is-active" data-lang="ru" aria-label="Русский язык">RU</button>
+            <button class="lang-btn" data-lang="en" aria-label="English language">EN</button>
+          </div>
+        </ul>
+      </nav>
+
+      <button class="a11y-btn" id="a11yBtn" aria-label="Настройки доступности" aria-expanded="false" aria-controls="a11yPanel">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/>
+        </svg>
+      </button>
+
+      <button class="burger" id="burger" type="button"
+              aria-label="Открыть меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="Настройки доступности">
+    <h4 data-i18n="a11y_title">Доступность</h4>
+    <div class="a11y-group">
+      <button id="a11ySpeak" data-i18n="a11y_speak">Озвучить</button>
+      <button id="a11yStop" data-i18n="a11y_stop">Стоп</button>
+    </div>
+    <div class="a11y-group">
+      <button id="a11yFontDec" data-i18n="a11y_font_down">A-</button>
+      <button id="a11yFontInc" data-i18n="a11y_font_up">A+</button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- ======================= ОБО МНЕ ======================= -->
+   <section class="section about-section">
+    <div class="container">
+      
+      <!-- Кнопка "На главную" -->
+      <a href="index.html" class="back-link" data-i18n="back_home">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        На главную
+      </a>
+
+      <div class="about-grid">
+        
+        <div class="about-column">
+          <h2 class="about-title" data-i18n="about_facts_title">Хаотичные факты обо мне</h2>
+          <ul class="about-list">
+            <li>Меня зовут Никита Шарпан</li>
+            <li>Я бы знатно орёг, если бы сказал сам себе 5 лет назад, что буду фотографом</li>
+            <li>11 лет занимался борьбой</li>
+            <li>Никогда не ходил в клубы</li>
+            <li>Никогда не был за границей</li>
+            <li>Матерюсь, особенно на съёмках</li>
+            <li>С женой вместе с 14 лет</li>
+            <li>Воспитываю дочку Мию</li>
+            <li>Меня 2 раза грабили в лифте</li>
+            <li>До 17 лет я выглядел как гопник</li>
+            <li>Однажды я уронил кольцо в унитаз</li>
+            <li>А ещё я одновременно мечтаю снять портрет для Дэ Ниро и обложку для Моргенштерна</li>
+          </ul>
+        </div>
+
+        <div class="about-image-wrapper">
+          <img src="foto about.jpg" alt="Никита Шарпан" class="about-image">
+        </div>
+
+        <div class="about-column">
+          <h2 class="about-title" data-i18n="about_shoot_title">Что я снимаю</h2>
+          <ul class="about-list about-list--plain">
+            <li>Идейный мужской портрет;</li>
+            <li>Неизбитый контент для блогов, личных брендов, бизнесов;</li>
+            <li>Обложки (музыкальные, журнальные, книжные и т.д.);</li>
+            <li>Актёрское портфолио;</li>
+            <li>Любые бешеные идеи, свои и ваши!</li>
+          </ul>
+        </div>
+
+      </div>
+      
+      <div class="about-cta">
+        <button class="button open-modal-btn" data-i18n="cta_btn">Написать мне</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= ПОДВАЛ ======================= -->
+<footer class="footer">
+  <div class="container footer__container">
+    <div class="footer__socials">
+      <a href="https://t.me/sharpanph" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="https://wa.me/79877503092" target="_blank" rel="noopener noreferrer">WhatsApp*</a>
+      <a href="https://vk.ru/sharpanph" target="_blank" rel="noopener noreferrer">VKontakte</a>
+    </div>
+    <div class="footer__contacts">
+      <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+      <span class="separator">/</span>
+      <a href="mailto:info@sharpan.ru">info@sharpan.ru</a>
+      <span class="separator">/</span>
+      <span>г. Москва</span>
+    </div>
+    <nav class="footer__nav">
+      <a href="index.html" data-i18n="nav_home">Главная</a>
+      <a href="about.html" data-i18n="nav_about">Обо мне</a>
+      <a href="index.html#portfolio" data-i18n="nav_portfolio">Портфолио</a>
+      <a href="index.html#services" data-i18n="nav_services">Услуги</a>
+      <a href="index.html#reviews" data-i18n="nav_reviews">Отзывы</a>
+      <a href="index.html#contacts" data-i18n="nav_contacts">Контакты</a>
+    </nav>
+    <div class="footer__disclaimer">
+      <p data-i18n="footer_disclaimer">Данный сайт разработан в рамках учебного процесса и является учебным проектом.</p>
+      <p data-i18n="footer_meta">*Meta (Instagram) признана экстремистской организацией и запрещена на территории РФ.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Наверх">&#8593;</button>
+
+<!-- ======================= МОДАЛЬНОЕ ОКНО ======================= -->
+<div class="modal" id="orderModal">
+  <div class="modal__overlay"></div>
+  <div class="modal__content">
+    <button class="modal__close" aria-label="Закрыть">&times;</button>
+    <h2 class="modal__title">Заказать съемку</h2>
+    <form class="modal__form" id="orderForm">
+      <div class="modal__options">
+        <label class="modal__radio-label">
+          <input type="radio" name="service" value="По-лайту" checked>
+          <span class="modal__radio-custom"></span>
+          <span class="modal__radio-text">По-лайту — 27 000 ₽</span>
+        </label>
+        <label class="modal__radio-label">
+          <input type="radio" name="service" value="Стандарт">
+          <span class="modal__radio-custom"></span>
+          <span class="modal__radio-text">Стандарт — от 41 000 ₽</span>
+        </label>
+        <label class="modal__radio-label">
+          <input type="radio" name="service" value="Идейная">
+          <span class="modal__radio-custom"></span>
+          <span class="modal__radio-text">Идейная — от 100 000 ₽</span>
+        </label>
+      </div>
+      <div class="modal__field">
+        <label for="modalName">Имя Фамилия</label>
+        <input type="text" id="modalName" placeholder="Как тебя зовут?" required>
+      </div>
+      <div class="modal__field">
+        <label for="modalAge">Сколько лет</label>
+        <input type="number" id="modalAge" placeholder="Например, 18" required>
+      </div>
+      <div class="modal__field">
+        <label for="modalEmail">E-mail</label>
+        <input type="email" id="modalEmail" placeholder="you@mail.ru" required>
+      </div>
+      <div class="modal__field">
+        <label for="modalPhone">Телефон</label>
+        <input type="tel" id="modalPhone" placeholder="+7 (999) 999-99-99" required>
+      </div>
+      
+      <!-- НОВОЕ ПОЛЕ ДЛЯ СООБЩЕНИЯ -->
+      <div class="modal__field">
+        <label for="modalMessage">Ваше сообщение (по желанию)</label>
+        <textarea id="modalMessage" placeholder="Расскажите о ваших пожеланиях, идеях или референсах..." rows="3"></textarea>
+      </div>
+
+      <button type="submit" class="modal__submit">Оформить заявку</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

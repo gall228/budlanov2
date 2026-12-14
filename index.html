@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мужской фотограф Никита Шарпан</title>
+  <meta name="description" content="Мужской фотограф Никита Шарпан — портфолио, услуги и контакты.">
+  <meta name="theme-color" content="#1e1e1e">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cuprum:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Ссылка для быстрого перехода к контенту -->
+<a href="#main-content" class="sr-only">Перейти к основному контенту</a>
+
+<!-- ======================= ШАПКА ======================= -->
+<header class="header">
+  <div class="header__inner">
+    <a class="header__logo" href="#main" aria-label="На главную">
+      <img src="logo.png" alt="Никита Шарпан — мужской фотограф">
+    </a>
+
+    <!-- Правая часть шапки: меню, языки, доступность, бургер -->
+    <div class="header__right">
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#main" data-i18n="nav_home">Главная</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav_about">Обо мне</a></li>
+          <li><a class="nav__link" href="#portfolio" data-i18n="nav_portfolio">Портфолио</a></li>
+          <li><a class="nav__link" href="#services" data-i18n="nav_services">Услуги</a></li>
+          <li><a class="nav__link" href="#reviews" data-i18n="nav_reviews">Отзывы</a></li>
+          
+          <!-- Переключатель языков -->
+          <div class="lang-switcher">
+            <button class="lang-btn is-active" data-lang="ru" aria-label="Русский язык">RU</button>
+            <button class="lang-btn" data-lang="en" aria-label="English language">EN</button>
+          </div>
+        </ul>
+      </nav>
+
+      <!-- Кнопка доступности -->
+      <button class="a11y-btn" id="a11yBtn" aria-label="Настройки доступности" aria-expanded="false" aria-controls="a11yPanel">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/>
+        </svg>
+      </button>
+
+      <!-- Кнопка меню для мобильных -->
+      <button class="burger" id="burger" type="button"
+              aria-label="Открыть меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Панель доступности (раскрывается из-под шапки) -->
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="Настройки доступности">
+    <h4 data-i18n="a11y_title">Доступность</h4>
+    <div class="a11y-group">
+      <button id="a11ySpeak" data-i18n="a11y_speak">Озвучить</button>
+      <button id="a11yStop" data-i18n="a11y_stop">Стоп</button>
+    </div>
+    <div class="a11y-group">
+      <button id="a11yFontDec" data-i18n="a11y_font_down">A-</button>
+      <button id="a11yFontInc" data-i18n="a11y_font_up">A+</button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- ======================= ГЛАВНАЯ (ГЕРОЙ) ======================= -->
+  <section class="hero" id="main">
+    <div class="hero-slider-wrap">
+      <div class="hero-slider" id="heroSlider" aria-label="Фотографии работ">
+        <div class="hero-slider__track">
+          <div class="hero-slider__slide"><img src="fail 4.jpg" alt="Работа 1"></div>
+          <div class="hero-slider__slide"><img src="fail 6.jpg" alt="Работа 2"></div>
+          <div class="hero-slider__slide"><img src="fail 15.jpg" alt="Работа 3"></div>
+          <div class="hero-slider__slide"><img src="fail 35.jpg" alt="Работа 4"></div>
+          <div class="hero-slider__slide"><img src="fail 31.jpg" alt="Работа 5"></div>
+          <div class="hero-slider__slide"><img src="fail 12.jpg" alt="Работа 6"></div>
+          <div class="hero-slider__slide"><img src="fail 27.jpg" alt="Работа 7"></div>
+          <div class="hero-slider__slide"><img src="fail 7.jpg" alt="Работа 8"></div>
+          <div class="hero-slider__slide"><img src="fail 28.jpg" alt="Работа 9"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__info">
+      <img class="hero__avatar" src="foto na.jpg" alt="Никита Шарпан">
+      <h1 class="hero__name">Никита Шарпан</h1>
+      <p class="hero__role" data-i18n="hero_role">Мужской фотограф в Москве</p>
+      <a href="about.html" class="button button--outline" data-i18n="hero_btn">Обо мне</a>
+    </div>
+  </section>
+
+  <!-- ======================= ПОРТФОЛИО ======================= -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <h2 class="section__title" data-i18n="portfolio_title">Портфолио</h2>
+      <p class="section__subtitle"></p>
+      <div class="portfolio-grid">
+        <figure class="portfolio-item"><img src="fail 1.jpg" alt="Работа 1" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 11.jpg" alt="Работа 2" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 14.jpg" alt="Работа 3" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 16.jpg" alt="Работа 4" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 18.jpg" alt="Работа 5" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 10.jpg" alt="Работа 6" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 17.jpg" alt="Работа 7" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 2.jpg" alt="Работа 8" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 19.jpg" alt="Работа 9" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 103.jpg" alt="Работа 10" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 24.jpg" alt="Работа 11" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 32.jpg" alt="Работа 12" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 100.jpg" alt="Работа 13" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 101.jpg" alt="Работа 14" loading="lazy"></figure>
+        <figure class="portfolio-item"><img src="fail 22.jpg" alt="Работа 15" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= УСЛУГИ ======================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section__title" data-i18n="services_title">Услуги</h2>
+      <p class="section__subtitle"></p>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3 class="service-card__title">По-лайту</h3>
+          <p class="service-card__desc">Портретная фотосессия (на фоне или в локации). Съёмка для актерского портфолио, блога, каталога и т.д.</p>
+          <div class="service-card__pricing">
+            <div class="service-card__price">27000р</div>
+            <div class="service-card__old-price">35000р</div>
+          </div>
+          <div class="service-card__images">
+            <img src="fail 51.png" alt="Пример фото 1" loading="lazy">
+            <img src="fail 50.png" alt="Пример фото 2" loading="lazy">
+          </div>
+          <ul class="service-card__features">
+            <li>1 час съёмки</li>
+            <li>Помощь в подготовке к съёмке</li>
+            <li>Все фотографии в цветокоррекции (около 60-70)</li>
+            <li>10 фото в более детальной обработке</li>
+            <li>Готовность фотографий в течение 1 месяца</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <h3 class="service-card__title">Стандарт</h3>
+          <p class="service-card__desc">Портретная фотосессия в студии/пространстве (оплачивается отдельно) или в локациях. С полной подготовкой, обсуждением образов и полное режиссирование съёмки.</p>
+          <div class="service-card__pricing">
+            <div class="service-card__price">от 41000р</div>
+            <div class="service-card__old-price">50000р</div>
+          </div>
+          <div class="service-card__images">
+            <img src="fail 60.png" alt="Пример фото 3" loading="lazy">
+            <img src="fail 61.png" alt="Пример фото 4" loading="lazy">
+          </div>
+          <ul class="service-card__features">
+            <li>2 часа съёмки</li>
+            <li>Помощь в подготовке к съёмке</li>
+            <li>Все фотографии в цветокоррекции (около 100)</li>
+            <li>20 фото в более детальной обработке</li>
+            <li>Готовность фотографий в течение 1 месяца</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <h3 class="service-card__title">Идейная/Контентная</h3>
+          <p class="service-card__desc">Идейная или Контентная фотосессия с полной проработкой концепции, идеи и образов. Съёмка обложек (музыкальных, журнальных и т. д., рекламы, идейных кадров для личного бренда, бизнеса, блога)</p>
+          <div class="service-card__pricing">
+            <div class="service-card__price">от 100000р</div>
+            <div class="service-card__old-price">от 120000р</div>
+          </div>
+          <div class="service-card__images">
+            <img src="fail 14.jpg" alt="Пример фото 5" loading="lazy">
+            <img src="fail 70.jpg" alt="Пример фото 6" loading="lazy">
+          </div>
+          <ul class="service-card__features">
+            <li>Индивидуальный подход к съёмке</li>
+            <li>Обсуждение общей концепции и идеи съёмки</li>
+            <li>2 образа от стилиста</li>
+            <li>30-40 финальных кадров</li>
+            <li>Готовность фотографий в течение 1 месяца</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ОТЗЫВЫ ======================= -->
+  <section class="section section--alt" id="reviews">
+    <div class="container">
+      <h2 class="section__title" data-i18n="reviews_title">Отзывы</h2>
+      <div class="reviews-grid">
+        <article class="review-item">
+          <img src="fail 1.jpg" alt="Надежда" class="review-avatar" loading="lazy">
+          <h3 class="review-name">Надежда</h3>
+          <p class="review-text">Лучший подарок мужу на ДР! Восторг! Очень необычное видение, раскрывающее характер человека под новым углом! Спасибо!</p>
+        </article>
+        <article class="review-item">
+          <img src="fail 4.jpg" alt="Владислав Сидоров" class="review-avatar" loading="lazy">
+          <h3 class="review-name">Владислав Сидоров</h3>
+          <p class="review-text">Если у вас последние фотографии - это те, которые сделали ваши родители. Никита - тот, кто поможет получить первый комплимент. И вы ему поверите!</p>
+        </article>
+        <article class="review-item">
+          <img src="fail 6.jpg" alt="Роман Лопатин" class="review-avatar" loading="lazy">
+          <h3 class="review-name">Роман Лопатин</h3>
+          <p class="review-text">Потрясающая фотосессия, исполненная мастером своего дела. И хоть она и была первой в моей жизни, а сам я не обладал никаким опытом в данной сфере, окончательный результат превзошел все мои ожидания. Очень круто, и хочется еще! Спасибо Никите!</p>
+        </article>
+        <article class="review-item">
+          <img src="fail 19.jpg" alt="Сергей Трегубов" class="review-avatar" loading="lazy">
+          <h3 class="review-name">Сергей Трегубов</h3>
+          <p class="review-text">Работа с Никитой прошла очень комфортно и профессионально. Приятно удивил подбор образов и работа всей команды - сплоченно, креативно и очень атмосферно. Отдельное спасибо за то, что референсы не были скопированы, а наоборот - были переосмыслены.</p>
+        </article>
+        <article class="review-item">
+          <img src="fail 16.jpg" alt="Максим Юрченко" class="review-avatar" loading="lazy">
+          <h3 class="review-name">Максим Юрченко</h3>
+          <p class="review-text">Никита, спасибо за такой опыт и результат! Первая фотосессия, результат которой мне нравится.<br>Было круто, что мне(не фотомодели) не нужно было думать, что делать и как, куда встать. Хочу больше фото в разных образах.</p>
+        </article>
+        <article class="review-item">
+          <img src="fail 18.jpg" alt="Смирнов Анатолий" class="review-avatar" loading="lazy">
+          <h3 class="review-name">Смирнов Анатолий</h3>
+          <p class="review-text">За два часа - 5 образов! Еще и в двух локациях! Супер продуктивно и быстро! Клево, что помогал с позами и поправлял постоянно!<br>Раскрыл меня с других, неизданых мне сторон!<br>Ну а по общению - как будто братишка ) ТОП!</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ПРИЗЫВ К ДЕЙСТВИЮ ======================= -->
+  <section class="cta-section">
+    <div class="container cta-container">
+      <button class="button button--large open-modal-btn" data-i18n="cta_btn">Написать мне</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= ПОДВАЛ ======================= -->
+<footer class="footer">
+  <div class="container footer__container">
+    <div class="footer__socials">
+      <a href="https://t.me/sharpanph" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="https://wa.me/79877503092" target="_blank" rel="noopener noreferrer">WhatsApp*</a>
+      <a href="https://vk.ru/sharpanph" target="_blank" rel="noopener noreferrer">VKontakte</a>
+    </div>
+    <div class="footer__contacts">
+      <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+      <span class="separator">/</span>
+      <a href="mailto:info@sharpan.ru">info@sharpan.ru</a>
+      <span class="separator">/</span>
+      <span>г. Москва</span>
+    </div>
+    <nav class="footer__nav">
+      <a href="#main" data-i18n="nav_home">Главная</a>
+      <a href="about.html" data-i18n="nav_about">Обо мне</a>
+      <a href="#portfolio" data-i18n="nav_portfolio">Портфолио</a>
+      <a href="#services" data-i18n="nav_services">Услуги</a>
+      <a href="#reviews" data-i18n="nav_reviews">Отзывы</a>
+      <a href="#contacts" data-i18n="nav_contacts">Контакты</a>
+    </nav>
+    <div class="footer__disclaimer">
+      <p data-i18n="footer_disclaimer">Данный сайт разработан в рамках учебного процесса и является учебным проектом.</p>
+      <p data-i18n="footer_meta">*Meta (Instagram) признана экстремистской организацией и запрещена на территории РФ.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Кнопка «наверх» -->
+<button class="to-top" id="toTop" type="button" aria-label="Наверх">&#8593;</button>
+
+<!-- ======================= МОДАЛЬНОЕ ОКНО ======================= -->
+<div class="modal" id="orderModal">
+  <div class="modal__overlay"></div>
+  <div class="modal__content">
+    <button class="modal__close" aria-label="Закрыть">&times;</button>
+    <h2 class="modal__title">Заказать съемку</h2>
+    <form class="modal__form" id="orderForm">
+      <div class="modal__options">
+        <label class="modal__radio-label">
+          <input type="radio" name="service" value="По-лайту" checked>
+          <span class="modal__radio-custom"></span>
+          <span class="modal__radio-text">По-лайту — 27 000 ₽</span>
+        </label>
+        <label class="modal__radio-label">
+          <input type="radio" name="service" value="Стандарт">
+          <span class="modal__radio-custom"></span>
+          <span class="modal__radio-text">Стандарт — от 41 000 ₽</span>
+        </label>
+        <label class="modal__radio-label">
+          <input type="radio" name="service" value="Идейная">
+          <span class="modal__radio-custom"></span>
+          <span class="modal__radio-text">Идейная — от 100 000 ₽</span>
+        </label>
+      </div>
+      <div class="modal__field">
+        <label for="modalName">Имя Фамилия</label>
+        <input type="text" id="modalName" placeholder="Как тебя зовут?" required>
+      </div>
+      <div class="modal__field">
+        <label for="modalAge">Сколько лет</label>
+        <input type="number" id="modalAge" placeholder="Например, 18" required>
+      </div>
+      <div class="modal__field">
+        <label for="modalEmail">E-mail</label>
+        <input type="email" id="modalEmail" placeholder="you@mail.ru" required>
+      </div>
+      <div class="modal__field">
+        <label for="modalPhone">Телефон</label>
+        <input type="tel" id="modalPhone" placeholder="+7 (999) 999-99-99" required>
+      </div>
+      
+      <!-- НОВОЕ ПОЛЕ ДЛЯ СООБЩЕНИЯ -->
+      <div class="modal__field">
+        <label for="modalMessage">Ваше сообщение (по желанию)</label>
+        <textarea id="modalMessage" placeholder="Расскажите о ваших пожеланиях, идеях или референсах..." rows="3"></textarea>
+      </div>
+
+      <button type="submit" class="modal__submit">Оформить заявку</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
